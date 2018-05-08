@@ -1,1 +1,5 @@
-Welcome to the PropertyChanged wiki!
+### 使い方
+
+1. NugetInstall
+1. 以下Issueを参考に、.vbprojをエディタで開いて参照追加
+Fody/PropertyChanged#313
